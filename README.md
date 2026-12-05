@@ -4,7 +4,7 @@
 
 ![Conceptual development workflow](docs/figures/architecture.svg)
 
-> **Status: v0.0 — initial scaffold.** All algorithms and tests are planned. The diagram is conceptual, not a result or an implemented system.
+> **Status: v0.0 - initial scaffold.** All algorithms and tests are planned. The diagram is conceptual, not a result or an implemented system.
 
 ## Project overview
 
@@ -21,12 +21,12 @@ An independent educational GNC project focused on civilian ground-vehicle state 
 
 | Phase | Planned learning and implementation |
 | --- | --- |
-| 01 — Probability | Random variables, mean, variance, covariance and reproducible noise |
-| 02 — Motion models | Position, velocity, acceleration, discretization and coordinate frames |
-| 03 — Linear estimation | Least squares, weighted least squares and linear Kalman filtering |
-| 04 — Nonlinear estimation | EKF fundamentals, Jacobian validation and orientation representations |
-| 05 — Multi-sensor studies | Synthetic GNSS, odometry and IMU-inspired observations; UKF as a stretch topic |
-| 06 — Verification | Ground-truth comparisons, error statistics, residual analysis and consistency checks |
+| 01 - Probability | Random variables, mean, variance, covariance and reproducible noise |
+| 02 - Motion models | Position, velocity, acceleration, discretization and coordinate frames |
+| 03 - Linear estimation | Least squares, weighted least squares and linear Kalman filtering |
+| 04 - Nonlinear estimation | EKF fundamentals, Jacobian validation and orientation representations |
+| 05 - Multi-sensor studies | Synthetic GNSS, odometry and IMU-inspired observations; UKF as a stretch topic |
+| 06 - Verification | Ground-truth comparisons, error statistics, residual analysis and consistency checks |
 
 **Minimum viable deliverable:** A reproducible linear Kalman-filter experiment with synthetic ground truth, a baseline comparison, uncertainty plots and tests. Advanced topics depend on progress and available time.
 
