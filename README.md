@@ -4,7 +4,7 @@
 
 ![Conceptual development workflow](docs/figures/architecture.svg)
 
-> **Status: v0.0 - initial scaffold.** All algorithms and tests are planned. The diagram is conceptual, not a result or an implemented system.
+> **Status:** Initial executable educational example. Remaining roadmap phases are planned.
 
 ## Project overview
 
@@ -88,3 +88,13 @@ Educational ground-vehicle experiments only, not operational navigation software
 ## License
 
 See [LICENSE](LICENSE).
+
+## First executable example
+
+Educational constant-velocity synthetic ground-vehicle position filter. Position is in metres, time in seconds, and speed in m/s. Measurement noise is Gaussian with known standard deviation. The shaded band uses the filter covariance. This is a one-dimensional simulated example.
+
+```bash
+python -m pip install -r requirements.txt
+python python/main.py --output position.png
+python -m unittest discover -s tests/python
+```
